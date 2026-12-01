@@ -532,8 +532,12 @@
                   <p>
                     The EIST is organized by query group, where a query group
                     contains at least one area of interest designed to answer a
-                    specific ecological/management question. Select your area of
-                    interest
+                    specific ecological/management question. The default name of
+                    the query group is <b>Default</b> - click on the query group
+                    name to rename it.
+                  </p>
+                  <p>
+                    Select your area of interest
                     <abbr title="Area of Interest">&#40;AOI&#41;</abbr> using at
                     least one of the following methods, to filter data
                     geographically.
@@ -551,7 +555,8 @@
                     example, you can select both an MLRA and a shapefile or you
                     can select an ESD, a shapefile, and a hand-drawn polygon and
                     they will be combined into a single area of interest. See
-                    the <b>Selectors</b> section below for details.
+                    the <b>Selectors</b> and <b>Project Key / ESD</b> sections
+                    below for details.
                   </p>
                   <div class="flex-col justify-center items-center">
                     <figure>
@@ -563,11 +568,12 @@
                       />
                       <figcaption class="p-0 m-0" style="text-align: center">
                         Step 1: Add your area of interest using
-                        <b>Draw Polygon</b>, <b>Upload Shapefile</b>, or
-                        <b>Selectors</b>.
+                        <b>Draw Polygon</b>, <b>Upload Shapefile</b>,
+                        <b>Selectors</b>, or <b>Project Key / ESD</b>.
                       </figcaption>
                     </figure>
                   </div>
+                  <p></p>
                   <h4 class="mt-">Draw Polygon</h4>
                   <p>
                     Use the <b>Zoom In</b> and <b>Zoom Out</b> buttons on the
@@ -590,16 +596,14 @@
                     Use this option to select one or more projects or other land
                     classifications. Click <b>Selectors</b>, then click
                     <b>Open Selectors List</b>. A new window opens allowing you
-                    to choose at least one selector type: <b>Project Key</b>,
-                    <abbr title="Ecological Site Description"><b>ESD</b></abbr
-                    >, <abbr title="Major Land Resource Area"><b>MLRA</b></abbr
+                    to choose at least one selector type:
+                    <abbr title="Major Land Resource Area"><b>MLRA</b></abbr
                     >, <b>Ecoregion Level #3</b>, <b>States</b> (US state
-                    boundaries), or <b>Continents</b>. ESDs and MLRAs are
-                    described in more detail in
+                    boundaries), or <b>Continents</b>. MLRAs are described in
+                    more detail in
                     <a id="jornada_url" class="underline" target="_blank"
-                      >Ecological Dynamics Interpretive Tool (EDIT).</a
-                    >
-                    Ecoregions can be found on the
+                      >Ecological Dynamics Interpretive Tool (EDIT)</a
+                    >. Ecoregions can be found on the
                     <a id="mlra_url" class="underline" target="_blank"
                       >EPA's website</a
                     >.
@@ -614,15 +618,40 @@
                       />
                       <figcaption class="p-0 m-0" style="text-align: center">
                         Step 1: <b>Selectors</b> window, showing the types of
-                        selectors available: <b>Project Key</b>, <b>ESD</b>,
-                        <b>MLRA</b>, <b>Ecoregion Level #3</b>, <b>States</b>,
-                        and <b>Continents</b>.
+                        selectors available: <b>MLRA</b>,
+                        <b>Ecoregion Level #3</b>, <b>States</b>, and
+                        <b>Continents</b>.
+                      </figcaption>
+                    </figure>
+                  </div>
+                  <h4>Project Key / ESD</h4>
+                  <p>
+                    Use the <b>Project Key / ESD</b> option to limit the plots
+                    to one or more <b>Project Keys</b> or
+                    <abbr title="Ecological Site Description"><b>ESDs</b></abbr
+                    >. Without an AOI the entire map is searched. ESDs are
+                    described in more detail in
+                    <a id="jornada_url" class="underline" target="_blank"
+                      >Ecological Dynamics Interpretive Tool (EDIT)</a
+                    >.
+                  </p>
+                  <div class="flex-col justify-center items-center">
+                    <figure>
+                      <img
+                        class="lightbox-image object-scale-down h-144 w-192"
+                        src="Screenshots/form-step1-aoi-projectkey-esd.png"
+                        alt="Add area of interest by ProjectKey or ESD"
+                        style="width: 100%"
+                      />
+                      <figcaption class="p-0 m-0" style="text-align: center">
+                        Step 1: <b>Project Key / ESD List</b> window, showing
+                        the <b>Project Key</b> or <b>ESD</b> options available.
                       </figcaption>
                     </figure>
                   </div>
                   <p>
-                    When you choose the selector type <b>Project Key</b>, the
-                    following alert displays:
+                    When you choose a <b>Project Key</b>, the following alert
+                    displays:
                   </p>
                   <div role="alert" class="alert alert-info">
                     <span
