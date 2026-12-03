@@ -1160,23 +1160,19 @@
                     <h3>Results</h3>
                   </a>
                   <p>
-                    In the <b>Results</b> section, review your query data
-                    summary, graph indicators, interact with the table, and
-                    generate reports.
-                  </p>
-                  <p>
-                    After the tool runs your query, view the summary of your
-                    query results.
+                    In the <b>Results</b> section, you can select indicators to
+                    graph, set benchmarks, graph indicators, interact with the
+                    table, and generate reports.
                   </p>
                   <figure>
                     <img
                       class="lightbox-image object-scale-down h-144 w-192"
-                      src="Screenshots/results-summary.png"
-                      alt="'Results' section showing a summary of query results."
+                      src="Screenshots/results-1-graph-select.png"
+                      alt="'Results' section options after running a query."
                       style="width: 100%"
                     />
                     <figcaption class="p-0 m-0" style="text-align: center">
-                      Results: Review the summary of your query results.
+                      <b>Results</b> section options after running a query.
                     </figcaption>
                   </figure>
                   <div id="Graph">
@@ -1188,18 +1184,11 @@
                     >
                       <h4>Graph</h4>
                     </a>
-                    <p>
-                      In the results summary, click the checkbox associated with
-                      the query groups you wish to see as part of a graphical
-                      comparison. Click <b>Select</b> in a query group if you
-                      only wish to choose one query group to graph. Then click
-                      <b>Compare Groups</b>.
-                    </p>
                     <h5>1. Select indicators to Graph</h5>
                     <p>
                       Click the <b>Select Indicators to Graph</b> button to
                       launch a window. Use the dropdown selection and filters to
-                      select Indicators that meet those criteria that exist
+                      select indicators that meet those criteria that exist
                       within the query group results.
                     </p>
                     <figure>
@@ -1224,28 +1213,86 @@
                       <b>Submit</b> to graph. Click <b>Close</b> to close the
                       window without saving.
                     </p>
-
-                    <h5>2. Graphs</h5>
+                    <h5>2. Benchmark</h5>
                     <p>
-                      This section allows the user to visualize each Indicator
-                      selected on the previous step.
+                      Click the <b>Enable Benchmarks?</b> box to enable. Click
+                      <b>Add Benchmarks</b> to open the
+                      <b>Apply Benchmarks</b> window. Benchmark ranges are
+                      automatically activated for each indicator selected to
+                      graph. Click the toggle to the left of the indicator name
+                      to inactivate a benchmark range.
                     </p>
                     <figure>
                       <img
                         class="lightbox-image object-scale-down h-144 w-192"
-                        src="Screenshots/results-2-graph.png"
-                        alt="Graph produced after using 'Select Indicators to Graph' window"
+                        src="Screenshots/results-2-benchmark-apply.png"
+                        alt="'Apply Benchmarks' window showing one active indicator benchmark range and one inactive range."
                         style="width: 100%"
                       />
                       <figcaption class="p-0 m-0" style="text-align: center">
-                        Results: Graph produced after selecting indicators to
-                        graph, then clicking <b>Next</b>.
+                        Results: <b>Apply Benchmarks</b> window showing one
+                        active indicator benchmark range and one inactive
+                        range."
                       </figcaption>
                     </figure>
                     <p>
-                      After selecting the indicators to graph, click the
-                      <b>Next</b> button at the bottom, and the graph appears.
+                      Use the <b>Number of benchmark ranges</b> dropdown to set
+                      up to 6 ranges. Input the upper and lower limits for your
+                      benchmark range, as well as the limit relations.
                     </p>
+                    <figure>
+                      <img
+                        class="lightbox-image object-scale-down h-144 w-192"
+                        src="Screenshots/results-2-benchmark-applied.png"
+                        alt="'Apply Benchmarks' window with options."
+                        style="width: 100%"
+                      />
+                      <figcaption class="p-0 m-0" style="text-align: center">
+                        Results: <b>Apply Benchmarks</b> window
+                      </figcaption>
+                    </figure>
+                    <p>
+                      Click <b>Submit</b> to set your benchmark ranges. Inspect
+                      your indicator benchmark settings, click the
+                      <b>Add Benchmarks</b> button again to edit your ranges.
+                      When your benchmarks are set, click <b>Next</b>.
+                    </p>
+                    <h5>3. Graphs</h5>
+                    <p>
+                      This section allows the user to visualize each indicator
+                      selected on the previous step. Graphs appear for each
+                      selected indicator to graph, showing benchmarks for those
+                      indicators with benchmark ranges set.
+                    </p>
+                    <figure>
+                      <img
+                        class="lightbox-image object-scale-down h-144 w-192"
+                        src="Screenshots/results-3-graph-benchmark.png"
+                        alt="Graph produced for the first selected indicator with benchmark ranges."
+                        style="width: 100%"
+                      />
+                      <figcaption class="p-0 m-0" style="text-align: center">
+                        Results: Graph produced for the first selected indicator
+                        with benchmark ranges.
+                      </figcaption>
+                    </figure>
+                    <p>
+                      Use the <b>Benchmark</b> toggle to hide or view the
+                      benchmark range boundaries. Scroll down to view your
+                      additional graphs.
+                    </p>
+                    <figure>
+                      <img
+                        class="lightbox-image object-scale-down h-144 w-192"
+                        src="Screenshots/results-3-graph-without-benchmark.png"
+                        alt="Graph produced for the second selected indicator without benchmarks."
+                        style="width: 100%"
+                      />
+                      <figcaption class="p-0 m-0" style="text-align: center">
+                        Results: Graph produced for the second selected
+                        indicator without benchmarks.
+                      </figcaption>
+                    </figure>
                     <p>
                       Use the <b>Box</b> and <b>Histogram</b> toggle to switch
                       between a box plot and histogram format. Some plots will
@@ -1471,19 +1518,6 @@
                         </tr>
                       </tbody>
                     </table>
-                    <!-- <h5 class="mt-8">Create New Graph</h5> -->
-                    <!-- <p>
-                        Click the <b>New Graph</b> button in the footer at the
-                        bottom of the results. A new window called <b>Select
-                        Fields to Graph</b> opens.
-                      </p> -->
-                    <!-- <p>
-                        Like the <b>Select Indicators</b> window you used to create your data summary, use this window's left sidebar to filter the indicator options by category: <b>Soil Attributes</b>, <b>Plant Attributes</b>, <b>Erosion Indicators</b>, or <b>Indicators of Rangeland Health</b>. Use the checkboxes next to the indicator names to include in your graph.
-                      </p> -->
-                    <!-- <p>
-                        Click the <b>Delete All Graphs</b> button to delete all
-                        graphs you created.
-                      </p> -->
                     <p>
                       Use the <b>Edit</b> button above your graph to open the
                       <b>Edit Graph</b> window, where you can change the graph's
@@ -1492,7 +1526,7 @@
                     <figure>
                       <img
                         class="lightbox-image object-scale-down h-144 w-192"
-                        src="Screenshots/results-2-graph-edit.png"
+                        src="Screenshots/results-3-graph-edit.png"
                         alt="'Edit Graph' window with options."
                         style="width: 100%"
                       />
@@ -1505,13 +1539,14 @@
                       and description in the text boxes. Use the
                       <b>Theme</b> dropdown to use preset color types. Click on
                       the graph color to open the color editor. Click
-                      <b>Settings</b> to <b>Reset Form</b> and
-                      <b>Erase Graphs</b>.
+                      <b>Settings</b> for more options: use <b>Reset Form</b> to
+                      clear your selections and use <b>Delete</b> to erase your
+                      graph.
                     </p>
                     <div role="alert" class="alert alert-warning">
                       <span
-                        >Note: You cannot undo <b>Reset Form</b> or
-                        <b>Erase Graphs</b>.</span
+                        >Note: You cannot undo the <b>Reset Form</b> or
+                        <b>Delete</b> options.</span
                       >
                     </div>
                     <p>
@@ -1520,7 +1555,8 @@
                     </p>
                     <p>
                       Click <b>Save Graph</b> to save your changes, or
-                      <b>Close</b> to return without saving.
+                      <b>Close</b> to close the <b>Edit Graphs</b> window
+                      without saving.
                     </p>
                   </div>
                   <div id="Export">
@@ -1530,7 +1566,7 @@
                       style="text-decoration: none"
                       aria-label="View data in reports and files"
                     >
-                      <h5 class="mt-8">3. Export</h5>
+                      <h5 class="mt-8">4. Export</h5>
                     </a>
                     <p>
                       This section allows exporting data in multiple formats:
@@ -1553,7 +1589,7 @@
                     <figure>
                       <img
                         class="lightbox-image object-scale-down h-144 w-192"
-                        src="Screenshots\results-3-export.png"
+                        src="Screenshots\results-4-export.png"
                         alt="Screenshot of 'Results' section 'Export' buttons named 'Report', 'Graphs (.zip)', and 'Shapefile'."
                         style="width: 100%"
                       />
@@ -1588,7 +1624,7 @@
                     <figure>
                       <img
                         class="lightbox-image object-scale-down h-144 w-192"
-                        src="Screenshots\results-3-export-report.png"
+                        src="Screenshots\results-4-export-report.png"
                         alt="'Report Generator' window with options visible."
                         style="width: 100%"
                       />
