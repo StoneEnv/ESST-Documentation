@@ -1020,7 +1020,7 @@
                     style="text-decoration: none"
                     aria-label="Create another query to compare with your data query"
                   >
-                    <h3>Step 3: Comparison</h3>
+                    <h3>Step 3: Comparison (Optional)</h3>
                   </a>
 
                   <p>
@@ -1164,21 +1164,11 @@
                     <h3>Results</h3>
                   </a>
                   <p>
-                    In the <b>Results</b> section, you can select indicators to
-                    graph, set benchmarks, graph indicators, interact with the
-                    table, and generate reports.
+                    In the <b>Results</b> section, you can select query group(s)
+                    and indicators to graph, set benchmarks, graph indicators,
+                    interact with the table, and generate reports.
                   </p>
-                  <figure>
-                    <img
-                      class="lightbox-image object-scale-down h-144 w-3xl"
-                      src="Screenshots/results-1-graph-select.png"
-                      alt="'Results' section options after running a query."
-                      style="width: 100%"
-                    />
-                    <figcaption class="p-0 m-0" style="text-align: center">
-                      <b>Results</b> section options after running a query.
-                    </figcaption>
-                  </figure>
+
                   <div id="Graph">
                     <a
                       href="#Graph"
@@ -1188,13 +1178,51 @@
                     >
                       <h4>Graph</h4>
                     </a>
+                    <h5>Compare Groups (Optional)</h5>
+                    <p>
+                      For queries with optional comparison groups, your Results
+                      section starts with options to <b>Select</b> which query
+                      group(s) to graph together. For comparison graphs, mark
+                      the checkboxes next to each query group(s) to graph, then
+                      click <b>Compare Groups</b>.
+                    </p>
+                    <p>
+                      Use the <b>Select</b> button to graph a single query
+                      group.
+                    </p>
+                    <figure>
+                      <img
+                        class="lightbox-image object-scale-down h-144 w-3xl"
+                        src="Screenshots/results-1-comparison.png"
+                        alt="'Results' section options after running a query with a comparison group."
+                        style="width: 100%"
+                      />
+                      <figcaption class="p-0 m-0" style="text-align: center">
+                        <b>Results</b> section options after running a query
+                        with a comparison group.
+                      </figcaption>
+                    </figure>
+                    <p>
+                      Users with no comparison groups can view the same landing
+                      page by tapping the left arrow button left of the
+                      <b>Graph</b> tab.
+                    </p>
                     <h5>1. Select indicators to Graph</h5>
                     <p>
                       Click the <b>Select Indicators to Graph</b> button to
-                      launch a window. Use the dropdown selection and filters to
-                      select indicators that meet those criteria that exist
-                      within the query group results.
+                      launch a window.
                     </p>
+                    <figure>
+                      <img
+                        class="lightbox-image object-scale-down h-144 w-3xl"
+                        src="Screenshots/results-1-graph-select.png"
+                        alt=""
+                        style="width: 100%"
+                      />
+                      <figcaption class="p-0 m-0" style="text-align: center">
+                        Results: <b>Select Indicators to graph</b> button
+                      </figcaption>
+                    </figure>
                     <figure>
                       <img
                         class="lightbox-image object-scale-down h-144 w-3xl"
@@ -1207,19 +1235,20 @@
                       </figcaption>
                     </figure>
                     <p>
-                      Here you can add new fields to graph by clicking the
-                      checkboxes in the window's left sidebar.
+                      Use the dropdown selection and filters to select
+                      indicators that meet those criteria that exist within the
+                      query group results. Click the checkboxes in the window's
+                      left sidebar to add new fields to graph.
                     </p>
                     <p>
-                      After making field selections, you can remove fields with
-                      the red <b>X</b> button next to the field you want to
-                      remove. When your field selections are complete, click
-                      <b>Submit</b> to graph. Click <b>Close</b> to close the
-                      window without saving.
+                      Remove selected fields with the red <b>X</b> button next
+                      to the field you want to remove. When your field
+                      selections are complete, click <b>Submit</b> to graph.
+                      Click <b>Close</b> to close the window without saving.
                     </p>
                     <h5>2. Benchmark</h5>
                     <p>
-                      Click the <b>Enable Benchmarks?</b> box to enable. Click
+                      Click the <b>Enable Benchmarks</b> box to enable. Click
                       <b>Add Benchmarks</b> to open the
                       <b>Apply Benchmarks</b> window. Benchmark ranges are
                       automatically activated for each indicator selected to
@@ -1263,21 +1292,21 @@
                     </p>
                     <h5>3. Graphs</h5>
                     <p>
-                      This section allows the user to visualize each indicator
-                      selected on the previous step. Graphs appear for each
-                      selected indicator to graph, showing benchmarks for those
-                      indicators with benchmark ranges set.
+                      Visualize each indicator you selected on the previous
+                      step. One graph appears for each selected indicator to
+                      graph, showing benchmarks for those indicators with
+                      benchmark ranges set.
                     </p>
                     <figure>
                       <img
                         class="lightbox-image object-scale-down h-144 w-3xl"
                         src="Screenshots/results-3-graph-benchmark.png"
-                        alt="Graph produced for the first selected indicator with benchmark ranges."
+                        alt="Graph produced for a selected indicator with benchmark ranges."
                         style="width: 100%"
                       />
                       <figcaption class="p-0 m-0" style="text-align: center">
-                        Results: Graph produced for the first selected indicator
-                        with benchmark ranges.
+                        Results: Graph produced for a selected indicator with
+                        benchmark ranges.
                       </figcaption>
                     </figure>
                     <p>
@@ -1293,8 +1322,20 @@
                         style="width: 100%"
                       />
                       <figcaption class="p-0 m-0" style="text-align: center">
-                        Results: Graph produced for the second selected
-                        indicator without benchmarks.
+                        Results: Graph produced for a selected indicator without
+                        benchmarks.
+                      </figcaption>
+                    </figure>
+                    <figure>
+                      <img
+                        class="lightbox-image object-scale-down h-144 w-3xl"
+                        src="Screenshots/results-3-graph-comparison.png"
+                        alt="Graph produced for a selected indicator without benchmarks."
+                        style="width: 100%"
+                      />
+                      <figcaption class="p-0 m-0" style="text-align: center">
+                        Results: Comparison graph produced for a selected
+                        indicator for two query groups with benchmarks.
                       </figcaption>
                     </figure>
                     <p>
