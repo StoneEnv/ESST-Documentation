@@ -34,8 +34,9 @@
             "https://www.landscapetoolbox.org/methods-manuals/monitoring-manual-2nd-edition/",
           iirh_url: "https://landscapetoolbox.org/methods-manuals/iirhv5/",
           jornada_url: "https://edit.jornada.nmsu.edu/",
-          mlra_url:
-            "https://www.nrcs.usda.gov/resources/data-and-reports/major-land-resource-area-mlra",
+          // Verify with client where to apply this:
+          // mlra_url:
+          //   "https://www.nrcs.usda.gov/resources/data-and-reports/major-land-resource-area-mlra",
           ecological_restoration_and_reclamation_url:
             "https://onlinelibrary.wiley.com/doi/10.1111/rec.13461",
           usda_nrcs_url:
@@ -65,6 +66,8 @@
           esri_singlepart_url:
             "https://desktop.arcgis.com/en/arcmap/latest/tools/data-management-toolbox/multipart-to-singlepart.htm",
           contact_email: "mailto:sarah.mccord@usda.gov",
+          ssurgo_url:
+            "https://www.nrcs.usda.gov/resources/data-and-reports/soil-survey-geographic-database-ssurgo",
           ssurgo_date: 2024,
         };
 
@@ -459,12 +462,8 @@
                   <h4>SSURGO Query Tool</h4>
                   <p>
                     Query the
-                    <a
-                      href="https://www.nrcs.usda.gov/resources/data-and-reports/soil-survey-geographic-database-ssurgo"
-                      >Soil Survey Geographic Database
-                      <abbr title="Soil Survey Geographic Database"
-                        >&#40;SSURGO&#41;</abbr
-                      ></a
+                    <a class="ssurgo_url"
+                      >Soil Survey Geographic Database (SSURGO)</a
                     >
                     by using the <b>SSURGO Query Tool</b> on the map.
                   </p>
@@ -472,8 +471,7 @@
                     <span
                       ><a
                         target="_blank"
-                        href="https://www.nrcs.usda.gov/resources/data-and-reports/soil-survey-geographic-database-ssurgo"
-                        class="text-blue-600 underline hover:text-blue-800"
+                        class="ssurgo_url text-blue-600 underline hover:text-blue-800"
                         >SSURGO database</a
                       >
                       last updated <span id="ssurgo_date_text"></span
@@ -493,11 +491,18 @@
                     </figure>
                   </div>
                   <p>
-                    Click the <b>SSURGO Query Tool</b> button to activate the
-                    tool. Then click a map location to query the SSURGO database
-                    for the selected location. After querying, a window named
-                    the <b>SSURGO Query Tool Report</b> opens, showing the
-                    SSURGO database query results for the selected location.
+                    Click the
+                    <b
+                      ><abbr title="Soil Survey Geographic Database"
+                        >SSURGO</abbr
+                      >
+                      Query Tool</b
+                    >
+                    button to activate the tool. Then click a map location to
+                    query the SSURGO database for the selected location. After
+                    querying, a window named the
+                    <b>SSURGO Query Tool Report</b> opens, showing the SSURGO
+                    database query results for the selected location.
                   </p>
                   <p>
                     Deactivate the SSURGO Query Tool without querying a location
@@ -602,10 +607,10 @@
                     >, <b>Ecoregion Level #3</b>, <b>States</b> (US state
                     boundaries), or <b>Continents</b>. MLRAs are described in
                     more detail in
-                    <a class="jornada_url underline" target="_blank"
+                    <a class="underline jornada_url" target="_blank"
                       >Ecological Dynamics Interpretive Tool (EDIT)</a
                     >. Ecoregions can be found on the
-                    <a id="mlra_url" class="underline" target="_blank"
+                    <a id="epa_url" class="underline" target="_blank"
                       >EPA's website</a
                     >.
                   </p>
@@ -630,9 +635,9 @@
                     Use the <b>Project Key / ESD</b> option to limit the plots
                     to one or more <b>Project Keys</b> or
                     <abbr title="Ecological Site Description"><b>ESDs</b></abbr
-                    >. Without an AOI the entire map is searched. ESDs are
+                    >. Without an AOI, the entire map is searched. ESDs are
                     described in more detail in
-                    <a class="jornada_url underline" target="_blank"
+                    <a class="underline esd_url" target="_blank"
                       >Ecological Dynamics Interpretive Tool (EDIT)</a
                     >.
                   </p>
@@ -846,7 +851,7 @@
                         style="width: 100%"
                       />
                       <figcaption class="p-0 m-0" style="text-align: center">
-                        Step 2: <b>Select indicators</b> window with the
+                        Step 2: <b>Select Indicators</b> window with the
                         dropdown indicator category menu open.
                       </figcaption>
                     </figure>
@@ -1905,9 +1910,9 @@
                         <td>Management actions</td>
                         <td>
                           Decisions and actions made under an approach to
-                          maintaining the health and productivity of an
-                          ecosystem while sustaining appropriate human uses.
-                          More details can be found in
+                          maintain the health and productivity of an ecosystem
+                          while sustaining appropriate human uses. More details
+                          can be found in
                           <a
                             id="brussard_1998"
                             class="underline"
@@ -1924,7 +1929,7 @@
                         <td>
                           Disturbances are events that cause marked changes to
                           the impacted area. Examples of ecological disturbances
-                          include Wildfires, landslides, floods, windstorms and
+                          include wildfires, landslides, floods, windstorms and
                           insect and pest outbreaks. Disturbances often come in
                           the form of short-term or temporary changes to the
                           landscape but can have very significant ecosystem
@@ -2001,7 +2006,7 @@
                           mechanisms, triggers, thresholds, and indicators of
                           threshold development. More details can be found on
                           the
-                          <a id="esd_url" class="underline" target="_blank"
+                          <a class="underline esd_url" target="_blank"
                             >Jornada website</a
                           >
                         </td>
@@ -2023,16 +2028,11 @@
 
                 <ul class="list-disc pl-14 mb-8">
                   <li>
-                    <a
-                      href="https://eist.landscapedatacommons.org/"
-                      class="underline"
-                      target="_blank"
-                      >EIST</a
-                    >
+                    <a id="app_url" class="underline" target="_blank">EIST</a>
                   </li>
                   <li>
                     <a
-                      href="https://www.nrcs.usda.gov/"
+                      id="natural_resources_conservation_service_url"
                       class="underline"
                       target="_blank"
                     >
@@ -2041,7 +2041,7 @@
                   </li>
                   <li>
                     <a
-                      href="https://jornada.nmsu.edu/"
+                      id="jornada_experimental_range_url"
                       class="underline"
                       target="_blank"
                     >
@@ -2049,11 +2049,7 @@
                     >
                   </li>
                   <li>
-                    <a
-                      href="https://www.blm.gov/"
-                      class="underline"
-                      target="_blank"
-                    >
+                    <a id="blm_url" class="underline" target="_blank">
                       Bureau of Land Management</a
                     >
                   </li>
